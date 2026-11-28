@@ -1,0 +1,9 @@
+{
+  "name": "The Letter Pilot",
+  "url": "https://theletterpilot.com/mcp",
+  "category": "commerce-travel",
+  "transport": "http",
+  "description": "Estimate USPS letter mailing, prepare a finished U.S. letter for private review, and check mailing status by reference. Estimates are free; physical mailing requires approval and payment.",
+  "endpoint": "https://theletterpilot.com/api/mcp",
+  "registry": "com.theletterpilot/the-letter-pilot"
+}
